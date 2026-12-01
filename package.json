@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/hello.js",
+    "dev": "tsc --watch"
+  }
+}
